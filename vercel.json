@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "env -u npm_config_cache_dir npm ci",
+  "buildCommand": "env -u npm_config_cache_dir npm run build",
+  "outputDirectory": "dist"
+}
